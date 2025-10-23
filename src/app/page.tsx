@@ -1,54 +1,44 @@
 "use client";
 
-import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
-import { useRef } from "react";
+import FindYourStory from "../components/button/FindYourStory";
 
 export default function Home() {
-  const sectionRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ["start start", "end start"],
-  });
-
-  const opacity = useTransform(scrollYProgress, [0, 0.4], [0, 1]);
-
   return (
-    <div>
-      {/* "scroll held" */}
-      <section ref={sectionRef} className="h-[200vh] relative">
-        <div className="sticky top-0 h-screen">
-          <motion.div style={{ opacity }} className="absolute inset-0">
-            <Image
-              src="/images/hero.jpg"
-              alt="Hero image"
-              fill
-              className="object-cover object-center"
-            />
-          </motion.div>
-
-          {/* Card */}
-          <div
-            className="absolute "
-            style={{
-              top: "60%",
-              left: "50%",
-              transform: "translate(-50%, -50%)",
-              width: "25vw",
-              aspectRatio: "4/4",
-            }}
-          >
-            <div className="absolute top-[60%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[25vw] aspect-[4/3] overflow-hidden border-2 border-white rounded-4xl">
-              <Image
-                src="/images/hero.jpg"
-                alt="Hero image card"
-                fill
-                style={{
-                  objectFit: "cover",
-                  transform: "translate(0%, -39%) scale(4.03)",
-                }}
-              />
+    <div className="@container mt-25 flex flex-col items-center">
+      <section>
+        <div className="flex flex-col md:flex-row gap-10  columns-2">
+          <article className="prose  lg:prose-3xl">
+            <h1 className="text-7xl ">
+              When we were kids, cars were more than machines, they were
+              <span className="text-primary"> dreams on wheels.</span>
+              {/* Gyerekként az autók nem járművek voltak, álmok négy keréken.{" "}
+              <span className="text-primary">
+                Mi pedig eggyre nagyobbról álmodtunk.
+              </span> */}
+            </h1>
+            <div
+              className="w-[450px]"
+              // className="w-[200px]"
+            >
+              <FindYourStory />
             </div>
+          </article>
+          <div className="relative border-18 border-b-55  rotate-1 rounded-md border-white w-[550px] h-[550px]">
+            <Image
+              src="/images/child_car.jpg"
+              alt="Child Car"
+              // width={1800}
+              // height={500}
+              fill
+              className="object-cover h-full w-full object-center"
+            />
+            <p className="absolute bottom-[-50px]  font-semibold  left-0 z-10 text-xl ">
+              Immo<span className="text-primary">all</span>
+            </p>
+            <p className="absolute bottom-[-50px] right-0 z-10 font-hero text-2xl ">
+              My first car
+            </p>
           </div>
         </div>
       </section>

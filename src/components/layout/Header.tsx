@@ -22,7 +22,7 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 z-50 w-full backdrop-blur-md">
       <nav className="mx-auto flex  items-center justify-between p-4">
-        <div className="font-display text-lg font-semibold ">Immoall</div>
+        <div className="text-lg font-semibold ">Immo<span className="text-primary">all</span></div>
         <div className="flex gap-4 ">
           <Link href="/about">Rólunk</Link>
           <Link href="/cars">Autók</Link>

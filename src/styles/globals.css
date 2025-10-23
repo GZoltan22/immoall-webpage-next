@@ -1,4 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap");
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 /* --- Theme definíció CSS változókkal --- */
 @theme {
@@ -12,17 +14,19 @@
   /* --color-brand-turquoise: #10ba9e; */
   --color-brand-turquoise: #22857b;
   /* --color-brand-dark: #0D1B2A; */
-  --color-brand-dark: #092436; /* typo color somehow */
+  --color-brand-dark: #092436;
+  /* typo color somehow */
   --color-brand-mid: #1b2638;
   --color-brand-light-bg: #e0e1dd;
 
-  /* --color-background: #E0E1DD; */
-  --color-background: #fff;
+  --color-background: #e0e1dd;
+  /* --color-background: #fff; */
   /* --color-background: #f2f1ed; */
   --color-background-dark: #0b1321;
 
   --font-sans: "Inter", system-ui, sans-serif;
   --font-poppins: "Poppins", sans-serif;
+  --font-hero: "Dancing Script", cursive;
 
   /* --radius-xl: 1rem;
   --radius-2xl: 1.25rem;
@@ -43,6 +47,9 @@
   /* --container-width: 1280px;
   --container-width-md: 960px;
   --container-width-sm: 640px; */
+
+  /* --text-h1: var(--text-5xl);
+  --text-h2: var(--text-4xl); */
 }
 
 body {
@@ -54,8 +61,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
-
 
 /* --- Dark mode --- */
 [data-theme="dark"] body {
