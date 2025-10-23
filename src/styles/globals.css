@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* --- Theme definíció CSS változókkal --- */
+@theme {
+  /* --color-primary: #19c37d; */
+  --color-primary: #22857b;
+  /* --color-primary-dark: #0d1b2a; */
+  --color-primary-dark: #092436;
+  --color-primary-light: #33d69f;
+
+  /* --color-brand-turquoise: #19C37D; */
+  /* --color-brand-turquoise: #10ba9e; */
+  --color-brand-turquoise: #22857b;
+  /* --color-brand-dark: #0D1B2A; */
+  --color-brand-dark: #092436; /* typo color somehow */
+  --color-brand-mid: #1b2638;
+  --color-brand-light-bg: #e0e1dd;
+
+  /* --color-background: #E0E1DD; */
+  --color-background: #fff;
+  /* --color-background: #f2f1ed; */
+  --color-background-dark: #0b1321;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+
+  /* --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.08); */
+
+  /* --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1); */
+
+  /* --breakpoint-xs: 480px;
+  --breakpoint-*: initial;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px; */
+
+  /* --container-width: 1280px;
+  --container-width-md: 960px;
+  --container-width-sm: 640px; */
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-brand-dark);
+  font-family: var(--font-sans);
+  /* transition: background-color 0.3s var(--transition-smooth),
+    color 0.3s var(--transition-smooth); */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+/* --- Dark mode --- */
+[data-theme="dark"] body {
+  background-color: var(--color-background-dark);
+  color: var(--color-brand-light-bg);
+}
