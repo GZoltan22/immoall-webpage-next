@@ -15,13 +15,14 @@
   --color-brand-turquoise: #22857b;
   /* --color-brand-dark: #0D1B2A; */
   --color-brand-dark: #092436;
-  /* typo color somehow */
+
+  /* typo color */
   --color-brand-mid: #1b2638;
   --color-brand-light-bg: #e0e1dd;
 
-  --color-background: #e0e1dd;
+  /* --color-background: #e0e1dd; */
+  --color-background: #f6f5eb;
   /* --color-background: #fff; */
-  /* --color-background: #f2f1ed; */
   --color-background-dark: #0b1321;
 
   --font-sans: "Inter", system-ui, sans-serif;

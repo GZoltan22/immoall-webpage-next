@@ -28,8 +28,6 @@ export default function Home() {
             <Image
               src="/images/child_car.jpg"
               alt="Child Car"
-              // width={1800}
-              // height={500}
               fill
               className="object-cover h-full w-full object-center"
             />
